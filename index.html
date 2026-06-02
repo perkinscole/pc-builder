@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Virtual PC Builder</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <header>
+        <h1>Virtual PC Builder</h1>
+        <p class="tagline">Pick a part for each slot and watch it install itself.</p>
+      </header>
+
+      <div id="budget-bar">
+        <div class="budget-row">
+          <span>Total</span>
+          <span id="total">$0</span>
+        </div>
+        <div class="budget-row muted">
+          <span>Budget</span>
+          <span id="budget">$0</span>
+        </div>
+        <div id="budget-track"><div id="budget-fill"></div></div>
+        <div id="budget-msg"></div>
+      </div>
+
+      <div id="categories"></div>
+
+      <button id="reset">Start Over</button>
+    </aside>
+
+    <main id="stage">
+      <div id="info-card" class="hidden">
+        <h2 id="info-title"></h2>
+        <p id="info-desc"></p>
+        <p id="info-teaches" class="teaches"></p>
+        <a id="info-link" target="_blank" rel="noopener" class="hidden">View part &rarr;</a>
+      </div>
+      <div id="step-banner"></div>
+    </main>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
